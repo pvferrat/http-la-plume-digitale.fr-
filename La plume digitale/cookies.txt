@@ -1,0 +1,17 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+la-plume-digitale.fr	TRUE	/wp-content/plugins	FALSE	1999999999	wordpress_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/wp-content/plugins	FALSE	1999999999	wordpress_sec_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/wp-admin	FALSE	1999999999	wordpress_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/wp-admin	FALSE	1999999999	wordpress_sec_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	PHPSESSID	e342a1299233e03848586d31d6df9d08
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpress_logged_in_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wp-settings-0	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wp-settings-time-0	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpress_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpress_sec_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpressuser_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpresspass_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wp-postpass_241014ccf5c8749c9f7e5b54c551bd79	+
+la-plume-digitale.fr	TRUE	/	FALSE	1999999999	wordpress_test_cookie	WP+Cookie+check
+
